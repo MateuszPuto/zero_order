@@ -26,7 +26,7 @@ WALL-CLOCK TIME BENCHMARK (120.0s Budget - Subspace Iteration)
   - Completed Steps: 1780
   - Final Loss:      2.8496
 
-However, Subspace method can reach similar validation loss given more training time: 
+However, Subspace method can reach similar validation loss given more training time, while generalizing better in long horizon optimization task: 
 
 Run 1/36: Adam, seed=42
   * Adam     | d= 64 | params= 265,600 | B= 8 S= 64 | 15s | steps=   758 | train=2.5054 | val=2.5218
