@@ -4,6 +4,6 @@ An experimental zero-order optimization approach exploring noise-based curvature
 
 The method uses perturbation-related signals to construct an approximate curvature matrix, extracts its dominant directions through incremental subspace iteration, and uses them to precondition SGD updates.
 
-Status
+## Status
 
 Experimental research prototype. Currently underperforms Adam in preliminary benchmarks. 
