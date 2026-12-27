@@ -8,6 +8,8 @@ The method uses perturbation-related signals to construct an approximate curvatu
 
 Experimental research prototype. Currently underperforms Adam in preliminary benchmarks. 
 
+### Results
+
 WALL-CLOCK TIME BENCHMARK (60.0s Budget - Subspace Iteration)
 * Baseline Adam:
   - Completed Steps: 1156
