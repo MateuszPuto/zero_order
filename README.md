@@ -27,7 +27,7 @@ WALL-CLOCK TIME BENCHMARK (120.0s Budget - Subspace Iteration)
   - Final Loss:      2.8496
 
 However, Subspace method can reach similar validation loss given more training time:
-Adam
+#### Adam
   * Adam     | d= 64 | params= 265,600 | B= 8 S= 64 | 15s | steps=   758 | train=2.5054 | val=2.5218
   * Adam     | d= 64 | params= 265,600 | B= 8 S= 64 | 30s | steps=  1570 | train=2.1179 | val=2.5963
   * Adam     | d= 64 | params= 265,600 | B= 8 S= 64 | 60s | steps=  3223 | train=1.4118 | val=3.4183
@@ -47,7 +47,7 @@ Adam
   * Adam     | d= 64 | params= 265,600 | B= 8 S= 64 | 840s | steps= 60117 | train=0.1294 | val=12.0754
   * Adam     | d= 64 | params= 265,600 | B= 8 S= 64 | 900s | steps= 64569 | train=0.1252 | val=12.4313
   * Adam     | d= 64 | params= 265,600 | B= 8 S= 64 | 1200s | steps= 85105 | train=0.1101 | val=13.0341
-Subspace
+#### Subspace
   * Subspace | d= 64 | params= 265,600 | B= 8 S= 64 | 15s | steps=   425 | train=3.4062 | val=3.2095
   * Subspace | d= 64 | params= 265,600 | B= 8 S= 64 | 30s | steps=   851 | train=3.0949 | val=3.0494
   * Subspace | d= 64 | params= 265,600 | B= 8 S= 64 | 60s | steps=  1703 | train=3.0955 | val=2.9080
